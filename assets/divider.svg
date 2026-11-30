@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="10" viewBox="0 0 1000 10" role="img" aria-label="Section divider"><title>Section divider</title><defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#3b82f6" stop-opacity="0"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></linearGradient>
+<style>.h{animation:m 5s linear infinite}@keyframes m{from{transform:translateX(-140px)}to{transform:translateX(1000px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style></defs>
+<rect y="4" width="1000" height="2" fill="url(#l)" opacity=".6"/>
+<rect class="h" y="3" width="120" height="4" rx="2" fill="#c4b5fd" opacity=".85"/></svg>
