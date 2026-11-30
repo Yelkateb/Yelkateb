@@ -50,13 +50,25 @@ Also on my list: SQL and databases, and the fundamentals of AI and machine learn
 
 ## ⭐ Featured projects
 
-These projects are in development and their repositories are private for now.
+Personal projects in development. Their repositories are private for now.
 
 <p align="center">
   <img src="./assets/projects/myvoice.svg" width="100%" alt="MyVoice: a personal assistant for iPhone with routines, reminders and calendar, in your own voice. TypeScript, React Native, Expo." />
 </p>
 <p align="center">
   <img src="./assets/projects/nutriworld.svg" width="100%" alt="NutriWorld: world cuisine meets sports nutrition. Recipes with nutrition data in French, English and German. JavaScript, Node.js." />
+</p>
+
+**Client and business work.** Built for real companies, so the code stays private.
+
+<p align="center">
+  <img src="./assets/projects/sorglos.svg" width="100%" alt="SORGLOS: website for a moving company in German and English, with a scroll-driven moving-day video. Astro, Tailwind CSS, TypeScript." />
+</p>
+<p align="center">
+  <img src="./assets/projects/raumivo.svg" width="100%" alt="Raumivo: bilingual website for a house-clearance company in the Rhine-Neckar region, with a quick inquiry form. Next.js, React, TypeScript." />
+</p>
+<p align="center">
+  <img src="./assets/projects/slm-elkateb.svg" width="100%" alt="SLM Elkateb: internal management platform for a company, covering clients, stock, orders, planning and reports. React, Vite, Supabase." />
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
